@@ -50,7 +50,7 @@ Each image is a real JUXON product photo from this repository. Click a photo to 
 - [Juxon010-3000A 3000W industrial charger](https://www.juxonpower.com/en/products/juxon010-3000a/?utm_source=github&utm_medium=referral&utm_campaign=juxon010_3000a)
 - [Juxon010-8000A 8000W industrial charger](https://www.juxonpower.com/en/products/juxon010-8000a/?utm_source=github&utm_medium=referral&utm_campaign=juxon010_8000a)
 
-The final voltage, current, connector, cable, cooling arrangement and label must be confirmed for each project. Typical production lead time is 23–30 days, depending on model, specification and order quantity.
+The final voltage, current, connector, cable, cooling arrangement and label must be confirmed for each project. Lead time is confirmed after the approved model, specification, order quantity and destination market are reviewed.
 
 ## OEM and compliance notes
 
